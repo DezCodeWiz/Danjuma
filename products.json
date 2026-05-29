@@ -1,0 +1,23 @@
+[
+    {
+        "id": 1,
+        "name": "Black Tee",
+        "description": "A super comfy tee shirt that is perfect for any occasion. Made from 100% cotton, this shirt is soft, breathable, and durable. Whether you're dressing up or dressing down, this black tee is a versatile addition to your wardrobe.",
+        "price": 19.99,
+        "image": "https://via.placeholder.com/150"
+    },
+    {
+        "id": 2,
+        "name": "White Tee",
+        "description": "Description for Product 2",
+        "price": 29.99,
+        "image": "https://via.placeholder.com/150"
+    },
+    {
+        "id": 3,
+        "name": "Product 3",
+        "description": "Description for Product 3",
+        "price": 39.99,
+        "image": "https://via.placeholder.com/150"
+    }
+]
